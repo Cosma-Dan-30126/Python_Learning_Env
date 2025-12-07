@@ -15,3 +15,5 @@ print(f"Paris: {paris_temp}°C")
 print(f"London: {london_temp}°C")
 print(f"Tokyo: {tokyo_temp}°C")
 print(f"Baciu: {baciu_temp}°C")
+
+print("Hello, World!")
